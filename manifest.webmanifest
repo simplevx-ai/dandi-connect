@@ -1,0 +1,17 @@
+{
+  "id": "./?app=dandi-connect",
+  "name": "단디 커넥트",
+  "short_name": "단디 커넥트",
+  "description": "네이버 쇼핑 커넥트·여행 커넥트·클립을 한곳에서 관리",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1e2963",
+  "theme_color": "#1e2963",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

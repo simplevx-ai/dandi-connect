@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1e2963">
+  <title>단디 커넥트</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="updater.js"></script>
+</head>
+<body>
+  <header class="top"><img src="icons/icon-192.png" alt=""><div><div class="title">단디 커넥트</div><div class="sub">쇼핑 커넥트 · 여행 커넥트 · 클립을 한곳에서</div></div></header>
+  <main id="view"></main>
+  <nav class="tabbar">
+    <button data-tab="home"><span>🏠</span>오늘</button>
+    <button data-tab="shop"><span>🛒</span>쇼핑</button>
+    <button data-tab="travel"><span>✈️</span>여행</button>
+    <button data-tab="clip"><span>🎬</span>클립</button>
+    <button data-tab="set"><span>⚙️</span>설정</button>
+  </nav>
+  <div id="toast"></div>
+  <script src="rules.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
