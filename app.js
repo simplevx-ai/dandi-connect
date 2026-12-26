@@ -1,6 +1,6 @@
 /* 단디 커넥트 — 쇼핑 커넥트·여행 커넥트·클립을 한곳에서 관리.
  * 자료는 이 폰(브라우저) 안에만 저장된다. 네이버에 자동으로 글을 올리지 않는다(발행은 사람이). */
-const APP_VERSION = '0.1.2';
+const APP_VERSION = '0.1.3';
 const KEY = 'dandi-connect-v1';
 const $ = (s, r = document) => r.querySelector(s);
 const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
